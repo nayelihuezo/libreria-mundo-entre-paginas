@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "nombre": "Harry Potter y la piedra filosofal",
+    "precio": 15.99,
+    "descripcion": "Un niño descubre que es mago y comienza su aventura en Hogwarts.",
+    "imagen": "/libros/hp1.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Harry Potter y la cámara secreta",
+    "precio": 15.99,
+    "descripcion": "Harry regresa a Hogwarts donde una misteriosa amenaza acecha a los estudiantes.",
+    "imagen": "/libros/hp2.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Harry Potter y el prisionero de Azkaban",
+    "precio": 16.99,
+    "descripcion": "Un peligroso prisionero escapa y parece estar buscando a Harry.",
+    "imagen": "/libros/hp3.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "Harry Potter y el cáliz de fuego",
+    "precio": 17.99,
+    "descripcion": "Harry compite en un torneo mágico lleno de desafíos y peligros.",
+    "imagen": "/libros/hp4.jpg"
+  },
+  {
+    "id": 5,
+    "nombre": "Harry Potter y la Orden del Fénix",
+    "precio": 18.99,
+    "descripcion": "Harry y sus amigos forman un grupo para enfrentar el regreso de Voldemort.",
+    "imagen": "/libros/hp5.jpg"
+  },
+  {
+    "id": 6,
+    "nombre": "Los juegos del hambre",
+    "precio": 14.99,
+    "descripcion": "Katniss participa en un mortal reality show para salvar a su familia.",
+    "imagen": "/libros/hg1.jpg"
+  },
+  {
+    "id": 7,
+    "nombre": "En llamas",
+    "precio": 14.99,
+    "descripcion": "La rebelión comienza a crecer mientras Katniss se convierte en símbolo.",
+    "imagen": "/libros/hg2.jpg"
+  },
+  {
+    "id": 8,
+    "nombre": "Sinsajo",
+    "precio": 14.99,
+    "descripcion": "La guerra final contra el Capitolio define el destino de Panem.",
+    "imagen": "/libros/hg3.jpg"
+  },
+  {
+    "id": 9,
+    "nombre": "Percy Jackson y el ladrón del rayo",
+    "precio": 13.99,
+    "descripcion": "Un joven descubre que es hijo de un dios griego y vive grandes aventuras.",
+    "imagen": "/libros/pj1.jpg"
+  },
+  {
+    "id": 10,
+    "nombre": "Percy Jackson y el mar de los monstruos",
+    "precio": 13.99,
+    "descripcion": "Percy emprende una misión para salvar su campamento.",
+    "imagen": "/libros/pj2.jpg"
+  },
+  {
+    "id": 11,
+    "nombre": "Divergente",
+    "precio": 12.99,
+    "descripcion": "En una sociedad dividida en facciones, una joven desafía el sistema.",
+    "imagen": "/libros/dv1.jpg"
+  },
+  {
+    "id": 12,
+    "nombre": "Insurgente",
+    "precio": 12.99,
+    "descripcion": "Tris lucha contra conspiraciones que amenazan su mundo.",
+    "imagen": "/libros/dv2.jpg"
+  },
+  {
+    "id": 13,
+    "nombre": "Leal",
+    "precio": 12.99,
+    "descripcion": "La verdad sobre la sociedad se revela en la conclusión de la saga.",
+    "imagen": "/libros/dv3.jpg"
+  },
+  {
+    "id": 14,
+    "nombre": "Cazadores de sombras: Ciudad de hueso",
+    "precio": 13.99,
+    "descripcion": "Clary descubre un mundo oculto de demonios y guerreros.",
+    "imagen": "/libros/cs1.jpg"
+  },
+  {
+    "id": 15,
+    "nombre": "Cazadores de sombras: Ciudad de ceniza",
+    "precio": 13.99,
+    "descripcion": "Clary continúa su búsqueda mientras los peligros aumentan.",
+    "imagen": "/libros/cs2.jpg"
+  },
+  {
+    "id": 16,
+    "nombre": "Maze Runner: Correr o morir",
+    "precio": 14.50,
+    "descripcion": "Un grupo de jóvenes intenta escapar de un laberinto mortal.",
+    "imagen": "/libros/mr1.jpg"
+  },
+  {
+    "id": 17,
+    "nombre": "Maze Runner: Prueba de fuego",
+    "precio": 14.50,
+    "descripcion": "Los sobrevivientes enfrentan un mundo devastado fuera del laberinto.",
+    "imagen": "/libros/mr2.jpg"
+  },
+  {
+    "id": 18,
+    "nombre": "La quinta ola",
+    "precio": 13.50,
+    "descripcion": "La humanidad lucha por sobrevivir a una invasión alienígena.",
+    "imagen": "/libros/qo1.jpg"
+  },
+  {
+    "id": 19,
+    "nombre": "El corredor del laberinto",
+    "precio": 14.50,
+    "descripcion": "Thomas despierta en un extraño lugar sin recordar su pasado.",
+    "imagen": "/libros/mr3.jpg"
+  },
+  {
+    "id": 20,
+    "nombre": "Ready Player One",
+    "precio": 16.00,
+    "descripcion": "Un joven compite en un mundo virtual para ganar una gran fortuna.",
+    "imagen": "/libros/rpo1.jpg"
+  }
+]
